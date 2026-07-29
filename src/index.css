@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Background — warm cream neutrals */
+  --background-50: 0.995 0.004 85;
+  --background-100: 0.975 0.008 85;
+  --background-200: 0.945 0.012 82;
+  --background-300: 0.895 0.016 80;
+  --background-400: 0.800 0.020 80;
+  --background-500: 0.680 0.020 80;
+  --background-600: 0.540 0.020 80;
+  --background-700: 0.410 0.018 80;
+  --background-800: 0.290 0.016 82;
+  --background-900: 0.190 0.012 85;
+  --background-950: 0.120 0.010 85;
+
+  /* Primary — burnt amber / warm orange (CTA + brand) */
+  --primary-50: 0.975 0.020 60;
+  --primary-100: 0.945 0.045 58;
+  --primary-200: 0.895 0.080 55;
+  --primary-300: 0.830 0.120 52;
+  --primary-400: 0.755 0.155 50;
+  --primary-500: 0.680 0.175 48;
+  --primary-600: 0.590 0.180 45;
+  --primary-700: 0.500 0.165 44;
+  --primary-800: 0.410 0.140 44;
+  --primary-900: 0.320 0.110 45;
+  --primary-950: 0.220 0.080 45;
+
+  /* Accent — deep emerald (secondary theme) */
+  --accent-50: 0.965 0.020 158;
+  --accent-100: 0.930 0.045 158;
+  --accent-200: 0.870 0.075 158;
+  --accent-300: 0.780 0.100 158;
+  --accent-400: 0.665 0.115 158;
+  --accent-500: 0.550 0.115 158;
+  --accent-600: 0.470 0.105 158;
+  --accent-700: 0.390 0.090 158;
+  --accent-800: 0.310 0.070 158;
+  --accent-900: 0.235 0.055 158;
+  --accent-950: 0.160 0.040 158;
+
+  /* Secondary — terracotta / warm clay */
+  --secondary-50: 0.970 0.020 35;
+  --secondary-100: 0.935 0.045 33;
+  --secondary-200: 0.875 0.080 32;
+  --secondary-300: 0.795 0.110 30;
+  --secondary-400: 0.700 0.135 28;
+  --secondary-500: 0.610 0.145 28;
+  --secondary-600: 0.530 0.140 28;
+  --secondary-700: 0.445 0.125 28;
+  --secondary-800: 0.360 0.100 28;
+  --secondary-900: 0.275 0.075 30;
+  --secondary-950: 0.185 0.055 32;
+
+  /* Foreground — refined near-black neutral */
+  --foreground-50: 0.985 0.002 85;
+  --foreground-100: 0.960 0.003 85;
+  --foreground-200: 0.910 0.004 85;
+  --foreground-300: 0.820 0.005 85;
+  --foreground-400: 0.680 0.005 85;
+  --foreground-500: 0.540 0.005 85;
+  --foreground-600: 0.420 0.005 85;
+  --foreground-700: 0.320 0.005 85;
+  --foreground-800: 0.230 0.005 85;
+  --foreground-900: 0.160 0.005 85;
+  --foreground-950: 0.100 0.005 85;
+
+  --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-label: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: oklch(var(--foreground-950));
+  background-color: oklch(var(--background-50));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+/* Honeypot styling — visually hidden via non-obvious CSS, still a real text input */
+.field-alt-wrap {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* Subtle animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fadeUp 0.7s ease-out both;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  animation: marquee 40s linear infinite;
+}
+
+/* Grain-like subtle texture using radial dots — token-based */
+.dotted-bg {
+  background-image: radial-gradient(oklch(var(--foreground-950) / 0.06) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
