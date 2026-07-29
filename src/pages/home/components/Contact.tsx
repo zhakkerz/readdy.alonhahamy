@@ -23,43 +23,23 @@ export default function Contact() {
                 a fit.
               </p>
 
-              <div className="mt-8 md:mt-10 space-y-4">
+              <div className="mt-8 md:mt-10">
                 <a
-                  href="mailto:alon@alonhahamy.com"
+                  href="tel:+18888663428"
                   className="flex items-center gap-4 rounded-lg bg-foreground-900/60 hover:bg-foreground-900 border border-foreground-800 hover:border-primary-500 px-5 py-4 transition-colors cursor-pointer"
                 >
                   <div className="w-11 h-11 flex items-center justify-center rounded-md bg-primary-500 text-background-50 dark:text-foreground-950 flex-shrink-0">
-                    <i className="ri-mail-line text-xl"></i>
+                    <i className="ri-phone-line text-xl"></i>
                   </div>
                   <div>
                     <div className="text-xs text-background-100/60 uppercase tracking-widest">
-                      Email
+                      Toll Free
                     </div>
                     <div className="font-heading text-base md:text-lg font-semibold">
-                      alon@alonhahamy.com
+                      888-866-3428
                     </div>
                   </div>
                   <i className="ri-arrow-right-line ml-auto text-xl text-background-100/60"></i>
-                </a>
-
-                <a
-                  href="https://www.linkedin.com/"
-                  target="_blank"
-                  rel="noopener noreferrer nofollow"
-                  className="flex items-center gap-4 rounded-lg bg-foreground-900/60 hover:bg-foreground-900 border border-foreground-800 hover:border-primary-500 px-5 py-4 transition-colors cursor-pointer"
-                >
-                  <div className="w-11 h-11 flex items-center justify-center rounded-md bg-accent-500 text-background-50 dark:text-foreground-950 flex-shrink-0">
-                    <i className="ri-linkedin-fill text-xl"></i>
-                  </div>
-                  <div>
-                    <div className="text-xs text-background-100/60 uppercase tracking-widest">
-                      LinkedIn
-                    </div>
-                    <div className="font-heading text-base md:text-lg font-semibold">
-                      Connect professionally
-                    </div>
-                  </div>
-                  <i className="ri-external-link-line ml-auto text-lg text-background-100/60"></i>
                 </a>
               </div>
             </div>
